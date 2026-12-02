@@ -40,7 +40,7 @@ Limoncete es un creador de contenido argentino de Counter-Strike 2 y jugador FAC
 - [Nuke en CS2](https://limoncete.tv/mapas/nuke/): Micro antirush de CT en Nuke, Lo mínimo para jugar CT en Nuke, Cómo tirar la pared de smokes en afuera de Nuke, Flash para el retake de A en Nuke
 - [Anubis en CS2](https://limoncete.tv/mapas/anubis/): Flash support y autoflash para medio en Anubis, Cómo bajar a aguas de Anubis sin hacer ruido, Kit buraco paso a paso en Anubis, Combo para entrar a B de Anubis por el hueco nuevo desde ratas
 - [Inferno en CS2](https://limoncete.tv/mapas/inferno/): Cómo jugar B de Inferno de CT para que no te pasen, Execute rápido y fácil en Inferno, Default básico de TT en Inferno (tip 25), Antirush de banana en Inferno
-- [Ancient en CS2](https://limoncete.tv/mapas/ancient/): Kit de baranda para frenar el rush de oscuro en Ancient, Las 8 smokes básicas en 1 minuto en Ancient, Kit de medio en Ancient: molo a baranda, deto y pop flash
+- [Ancient en CS2](https://limoncete.tv/mapas/ancient/): Las 8 smokes básicas en 1 minuto en Ancient, Kit de baranda para frenar el rush de oscuro en Ancient, Kit de medio en Ancient: molo a baranda, deto y pop flash
 
 ## Videos explicados
 - [Smoke de palacio desde triple CT en Mirage (CS2)](https://limoncete.tv/videos/smoke-de-palacio-desde-triple-ct-en-mirage/): Es el único humo a palacio que tenés que saber siendo el jugador de A de CT: lo tirás sin asomarte, sin que te meta una el AWP y sin ir hasta arena, donde te escuchan.
@@ -108,3 +108,5 @@ Limoncete es un creador de contenido argentino de Counter-Strike 2 y jugador FAC
 - [Las 7 smokes básicas de TT en 1 minuto en Anubis (CS2)](https://limoncete.tv/videos/smokes-basicas-de-tt-en-1-minuto-en-anubis/): Las 7 smokes más básicas de TT en Anubis en un minuto: medio, ratas, heaven, liga, CT, insane y la de rush B.
 - [Molotov para el retake de B a plataforma en Dust2 (CS2)](https://limoncete.tv/videos/molotov-retake-b-a-plataforma-en-dust2/): Una molotov para el retake de B en Dust2 que cae en plataforma, para sacar de ahí al TT antes de entrar a retomar el site.
 - [La importancia de tener bien configuradas las sombras en CS2](https://limoncete.tv/videos/importancia-de-configurar-las-sombras-en-cs2/): Por qué importa tener bien configuradas las sombras en la configuración de video de CS2.
+- [Las 4 smokes básicas de TT en Cache (CS2)](https://limoncete.tv/videos/smokes-basicas-de-tt-en-cache/): Las 4 smokes de TT que tenés que saber en Cache: medio, CT de B, heaven de B y ruta de A.
+- [Doble autoflash para salir a fondo en el rush de TT en Dust2 (CS2)](https://limoncete.tv/videos/doble-autoflash-para-salir-a-fondo-en-dust2/): Dos autoflashes seguidas para salir a fondo en el rush de TT en Dust2, sin depender de la flash de un compañero.

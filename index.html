@@ -38,7 +38,7 @@
 <header class="cabecera">
 <div class="envoltura">
 <a class="logo" href="/" aria-label="Limoncete, inicio"><img src="/img/poses/firma-cabeza.webp" alt="" width="42" height="42"><span class="logo-txt">LIMON<span>CETE</span></span></a>
-
+<a class="buscar-boton" href="/buscar/" aria-label="Buscar videos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></a>
 <button class="menu-boton" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
 <nav class="nav" id="menu" aria-label="Principal"><ul><li><a href="/" aria-current=page>Inicio</a></li><li><a href="/guia-nivel-10/">Guía nivel 10</a></li><li><a href="/mapas/">Mapas</a></li><li><a href="/asi-piensa-un-level-10/">Así piensa</a></li><li><a href="/videos/">Videos</a></li><li><a href="/config/">Config</a></li><li><a href="/streams/">Streams</a></li><li><a href="/preguntas-frecuentes/">Preguntas</a></li><li><a href="/sobre-mi/">Sobre mí</a></li></ul></nav>
 </div>
@@ -50,13 +50,29 @@
 <span class="etiqueta">Streamer argentino de CS2 · FACEIT nivel 10</span>
 <h1><span style="color:#fff">Limon</span><span class="acento">cete</span></h1>
 <p class="frase">Tutoriales, lineups y tips de <strong>Counter-Strike 2</strong> para llegar a <strong class="acento">nivel 10 de FACEIT</strong>.</p>
+<form class="buscador" action="/buscar/" method="get" role="search">
+<label class="oculto" for="q-124">Buscar videos</label>
+<input id="q-124" type="search" name="q" placeholder="Buscá un video: smoke ventana mirage, antirush nuke…" autocomplete="off" enterkeyhint="search">
+<button class="boton" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Buscar</span></button>
+</form>
 <div class="botones">
 <a class="boton" href="/guia-nivel-10/">Guía para llegar a nivel 10 →</a>
 <a class="boton citrico-b" href="https://kick.com/limoncetee" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 3h6v5h2V6h2V4h2V3h6v6h-2v2h-2v2h2v2h2v6h-6v-1h-2v-2h-2v-2H9v5H3z"/></svg> Streams en Kick</a>
-<a class="boton secundario" href="https://discord.gg/jButpEaaqe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M19 5.5A16 16 0 0 0 15 4l-.5 1a14 14 0 0 0-5 0L9 4a16 16 0 0 0-4 1.5C2.5 9.3 1.8 13 2.2 16.6A16 16 0 0 0 7 19l1-1.6a10 10 0 0 1-1.6-.8l.4-.3a11.5 11.5 0 0 0 10.4 0l.4.3-1.6.8 1 1.6a16 16 0 0 0 4.8-2.4c.5-4.2-.8-7.9-2.8-11.1zM8.8 14.5c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.4 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg> Discord El Limonero</a>
 </div>
 </div>
 <div class="imagen"><a class="globo" href="/guia-nivel-10/level-1-5/">¡Arrancá por acá! →</a><img src="/img/poses/senalar-izquierda.webp" alt="El limón con anteojos negros, personaje de Limoncete, señalando la guía" width="560" height="553" fetchpriority="high"></div>
+</div></section>
+
+<section class="seccion camino" aria-labelledby="t-camino"><div class="envoltura">
+<h2 id="t-camino">¿Por dónde <span class="acento">arranco</span>?</h2>
+<ol class="pasos">
+<li><span class="num">1</span><h3>Según tu nivel</h3><p>Qué conceptos trabajar y en qué orden. Tocá tu nivel de FACEIT:</p>
+<div class="niveles-paso"><a href="/guia-nivel-10/level-1-5/"><img src="/img/faceit-nivel-5.svg" alt="" width="40" height="40" loading="lazy"><span>Level 1–5</span></a><a href="/guia-nivel-10/level-6-8/"><img src="/img/faceit-nivel-8.svg" alt="" width="40" height="40" loading="lazy"><span>Level 6–8</span></a><a href="/guia-nivel-10/level-9/"><img src="/img/faceit-nivel-9.svg" alt="" width="40" height="40" loading="lazy"><span>Level 9</span></a></div></li>
+<li><span class="num">2</span><h3>Según tu mapa</h3><p>Las smokes, flashes y molotovs de cada mapa, de las básicas a las avanzadas:</p>
+<div class="chips-paso"><a href="/mapas/mirage/">Mirage</a><a href="/mapas/dust2/">Dust2</a><a href="/mapas/nuke/">Nuke</a><a href="/mapas/anubis/">Anubis</a><a href="/mapas/inferno/">Inferno</a><a href="/mapas/ancient/">Ancient</a><a href="/mapas/cache/">Cache</a></div></li>
+<li><span class="num">3</span><h3>Buscá algo puntual</h3><p>Escribí la lata, la posición o la mecánica que necesitás. Por ejemplo:</p>
+<div class="chips-paso"><a href="/buscar/?q=smoke%20ventana%20mirage">smoke ventana mirage</a><a href="/buscar/?q=antirush%20nuke">antirush nuke</a><a href="/buscar/?q=flash%20retake%20nuke">flash retake nuke</a><a href="/buscar/?q=rushear%20mid%20dust2">rushear mid dust2</a></div><a class="boton secundario" href="/buscar/">Abrir el buscador →</a></li>
+</ol>
 </div></section>
 <nav class="cinta" aria-label="Redes de Limoncete"><span class="titulo-cinta">Seguime en mis redes</span><a href="https://www.instagram.com/limoncete.tv/" target="_blank" rel="me noopener" aria-label="Instagram: @limoncete.tv"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg><span>@limoncete.tv</span></a><a href="https://www.tiktok.com/@limoncete.tv" target="_blank" rel="me noopener" aria-label="TikTok: @limoncete.tv"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.5 2h3a4.6 4.6 0 0 0 4.5 4.3v3.1a7.7 7.7 0 0 1-4.5-1.5v7a6.4 6.4 0 1 1-6.4-6.4c.3 0 .6 0 .9.1v3.2a3.3 3.3 0 1 0 2.5 3.2z"/></svg><span>@limoncete.tv</span></a><a href="https://kick.com/limoncetee" target="_blank" rel="me noopener" aria-label="Kick: limoncetee"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 3h6v5h2V6h2V4h2V3h6v6h-2v2h-2v2h2v2h2v6h-6v-1h-2v-2h-2v-2H9v5H3z"/></svg><span>limoncetee</span></a><a href="https://www.youtube.com/@limoncetee" target="_blank" rel="me noopener" aria-label="YouTube: @limoncetee"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path class="hueco" d="M10 9l5 3-5 3z"/></svg><span>@limoncetee</span></a><a href="https://discord.gg/jButpEaaqe" target="_blank" rel="me noopener" aria-label="Discord: El Limonero"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M19 5.5A16 16 0 0 0 15 4l-.5 1a14 14 0 0 0-5 0L9 4a16 16 0 0 0-4 1.5C2.5 9.3 1.8 13 2.2 16.6A16 16 0 0 0 7 19l1-1.6a10 10 0 0 1-1.6-.8l.4-.3a11.5 11.5 0 0 0 10.4 0l.4.3-1.6.8 1 1.6a16 16 0 0 0 4.8-2.4c.5-4.2-.8-7.9-2.8-11.1zM8.8 14.5c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.4 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg><span>El Limonero</span></a><a href="https://www.faceit.com/es/players/Limoncete" target="_blank" rel="me noopener" aria-label="FACEIT: Limoncete"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22 3 7.5 10.2H2.6c-.6 0-.8.7-.3 1L18 21c.3.2.7 0 .7-.4V9.8L22 3.6z"/></svg><span>Limoncete</span></a></nav>
 

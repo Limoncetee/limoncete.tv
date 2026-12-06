@@ -426,3 +426,52 @@ a.seguir-video:hover{transform:rotate(-1deg) translateY(-3px);box-shadow:0 0 0 3
 .caja-calentamiento>p{color:var(--texto-2);margin:0 0 16px}
 .rt-concepto{border-color:var(--lima-osc);background:linear-gradient(135deg,rgba(118,255,3,.08),transparent 60%),var(--tarjeta)}
 .rt-concepto .rt-min{font-size:2.2rem;text-align:center}
+/* Índice completo (06/12) */
+.indice-completo .ind-grupo{border:3px solid var(--tinta);border-radius:14px;box-shadow:0 0 0 3px var(--borde);background:var(--tarjeta);margin-bottom:14px}
+.indice-completo .ind-grupo[open]{box-shadow:0 0 0 3px var(--lima)}
+.indice-completo summary{cursor:pointer;padding:14px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;font:400 1.35rem var(--titulos);text-transform:uppercase}
+.indice-completo summary::-webkit-details-marker{display:none}
+.indice-completo summary a{color:inherit;text-decoration:none}
+.indice-completo summary a:hover{color:var(--lima)}
+.indice-completo .ind-cant{font:700 .95rem var(--cuerpo);padding:2px 10px;border:2px solid var(--tinta);border-radius:999px;background:var(--lima);color:var(--tinta)}
+.indice-completo .ind-cuerpo{padding:0 18px 14px}
+.indice-completo h4{margin:14px 0 6px;font-size:1.15rem}
+.indice-completo h4 a{color:var(--lima);text-decoration:none}
+.indice-completo h5{margin:10px 0 4px;font-size:1rem;color:var(--texto-2);text-transform:uppercase;letter-spacing:.04em}
+.indice-completo .ind-videos{margin:0 0 6px;padding-left:20px}
+.indice-completo .ind-videos li{margin:4px 0;line-height:1.35}
+.indice-completo .ind-videos a{color:var(--texto)}
+.indice-completo .ind-videos a:hover{color:var(--lima)}
+/* Patrocinadores (06/12) */
+.patros{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;margin-top:14px}
+.patro{border:3px solid var(--tinta);border-radius:16px;box-shadow:0 0 0 3px var(--borde);background:var(--tarjeta);padding:18px;display:flex;flex-direction:column;gap:10px}
+.patro-upgrader{box-shadow:0 0 0 3px #ffd600}
+.patro-evereyn{box-shadow:0 0 0 3px #9b4dff}
+.patro-img{display:block;border-radius:12px;overflow:hidden;background:#fff}
+.patro-upgrader .patro-img{background:transparent}
+.patro-img img{display:block;width:100%;height:auto}
+.patro h3{margin:4px 0 0;font-size:1.4rem}
+.patro p{margin:0}
+.patro .boton{align-self:flex-start}
+.codigo-copiar{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:12px;border:2px dashed #ffd600;border-radius:12px;background:#1a160c}
+.codigo-copiar .codigo{font:400 2rem var(--titulos);letter-spacing:.06em;color:#ffd600}
+.codigo-copiar .boton{min-height:44px;padding:6px 16px;font-size:1rem;background:#ffd600}
+.copiado{font-weight:700;color:var(--lima)}
+.aviso-18{margin-top:2px}
+.pie-patro{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:0 0 22px;padding:12px 16px;border:2px solid #ffd600;border-radius:12px;background:#1a160c;font-weight:700}
+.pie-patro strong{color:#ffd600;letter-spacing:.05em}
+.pie-patro button.chip{cursor:pointer;font-family:var(--cuerpo)}
+/* Bando con el muñeco de Limoncete (06/12) */
+.bando{display:inline-flex;align-items:center;gap:8px;padding:3px 12px 3px 4px;border:2px solid var(--tinta);border-radius:10px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.95rem}
+.bando img{width:auto;height:52px;border-radius:6px}
+.bando-t{background:#ffcf33;color:var(--tinta)}
+.bando-ct{background:#5ab4ff;color:var(--tinta)}
+.bando.grande{font-size:1.15rem;padding:4px 16px 4px 6px}
+.bando.grande img{height:70px}
+.lado-cab{display:flex;align-items:center;gap:18px;margin:6px 0 16px;padding:12px 18px;border:3px solid var(--tinta);border-radius:16px;background:var(--tarjeta)}
+.lado-cab img{width:auto;height:210px;flex:none}
+.lado-cab p{margin:0;display:flex;flex-direction:column;gap:6px}
+.lado-cab strong{font:400 2.2rem var(--titulos);text-transform:uppercase;line-height:1}
+.lado-t{box-shadow:0 0 0 3px #ffcf33}.lado-t strong{color:#ffcf33}
+.lado-ct{box-shadow:0 0 0 3px #5ab4ff}.lado-ct strong{color:#5ab4ff}
+@media (max-width:520px){.lado-cab img{height:120px}.lado-cab strong{font-size:1.6rem}}

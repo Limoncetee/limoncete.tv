@@ -3,9 +3,18 @@
   var boton = document.querySelector('.menu-boton');
   var nav = document.getElementById('menu');
   if (boton && nav) {
-    boton.addEventListener('click', function () {
-      var abierto = nav.classList.toggle('abierto');
+    var menu = function (abierto) {
+      nav.classList.toggle('abierto', abierto);
+      boton.classList.toggle('abierto', abierto);
       boton.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+      boton.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú');
+    };
+    boton.addEventListener('click', function () { menu(!nav.classList.contains('abierto')); });
+    document.addEventListener('click', function (ev) {
+      if (nav.classList.contains('abierto') && !nav.contains(ev.target) && !boton.contains(ev.target)) menu(false);
+    });
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape' && nav.classList.contains('abierto')) { menu(false); boton.focus(); }
     });
   }
   document.querySelectorAll('.embed button[data-src]').forEach(function (b) {
@@ -15,6 +24,7 @@
       f.title = b.getAttribute('data-titulo') || 'Video de Limoncete';
       f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
       f.allowFullscreen = true;
+      b.parentNode.classList.add('andando');
       b.parentNode.replaceChild(f, b);
     });
   });

@@ -60,6 +60,7 @@
       v._m = palabras(normal(v.m));
       v._s = palabras(normal(v.s + ' ' + (v.b === 'T' ? 'tt' : v.b === 'CT' ? 'ct' : '')));
       v._k = palabras(normal(v.e + ' ' + v.k));
+      if (v.p) v._t = v._t.concat(v._k); // páginas: sus palabras valen como título
     });
   }
 
@@ -98,7 +99,7 @@
       });
       if (!encontradas) return;
       letras.forEach(function (l) { if (v._t.indexOf(l) > -1) total += 3; });
-      total += Math.log(1 + (v.v || 0)) / 10 + (v.min ? 0.5 : 0);
+      total += Math.log(1 + (v.v || 0)) / 10 + (v.min ? 0.5 : 0) + (v.p ? 4 : 0);
       (encontradas === vars.length ? todos : parciales).push({ v: v, p: total, n: encontradas });
     });
     var orden = function (a, b) { return b.n - a.n || b.p - a.p; };
@@ -118,10 +119,12 @@
     if (v.b && !v.min) chips += '<span class="chip naranja">' + esc(v.b) + '</span>';
     var afuera = !!v.x;
     var attrs = afuera ? ' target="_blank" rel="noopener"' : '';
-    var accion = afuera ? 'Ver en ' + (RED[v.x] || 'la red') + ' ↗' : 'Ver el video →';
+    var accion = afuera ? 'Ver en ' + (RED[v.x] || 'la red') + ' ↗' : v.p ? 'Ir a la página →' : 'Ver el video →';
     var dentro = v.en ? '<p>Dentro del video: <strong>' + esc(v.en) + '</strong>' +
       (v.min && v.x !== 'youtube' ? '. Adelantalo hasta el ' + esc(v.min) + '.' : '') + '</p>' : '';
-    return '<article class="tarjeta reel"><div class="datos">' + chips + '</div>' +
+    var foto = v.i ? '<span class="mini"><img src="' + esc(v.i) + '" alt="" width="270" height="480" loading="lazy"></span>' :
+      '<span class="mini sin-foto"><img src="/img/' + (v.m && !/cache/i.test(v.m) ? 'mapa-' + normal(v.m).replace(/ /g, '') : 'poses/firma-cabeza') + '.webp" alt="" width="64" height="64"></span>';
+    return '<article class="tarjeta reel">' + foto + '<div class="datos">' + chips + '</div>' +
       '<h3><a href="' + esc(v.u) + '"' + attrs + '>' + esc(v.t) + '</a></h3>' + dentro +
       '<div class="ver"><a href="' + esc(v.u) + '"' + attrs + '>' + accion + '</a></div></article>';
   }

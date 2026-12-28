@@ -18,6 +18,30 @@
       b.parentNode.replaceChild(f, b);
     });
   });
+  // Barra de Kick: «En vivo» solo si está transmitiendo; si no, el próximo directo (hora argentina).
+  // Los horarios son los de datos/sitio.json → horarios_stream: si cambian, cambiarlos en los dos lados.
+  var barra = document.querySelector('.barra-kick');
+  var estadoKick = barra && barra.querySelector('.estado-kick');
+  if (estadoKick) {
+    var DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+    var HORAS = { 0: [17, 30], 2: [17, 0], 3: [17, 0], 4: [17, 0], 5: [20, 0], 6: [20, 0] };
+    var ar = new Date(Date.now() - 3 * 3600e3); // Argentina es UTC-3 todo el año
+    for (var i = 0; i < 8; i++) {
+      var dia = (ar.getUTCDay() + i) % 7, h = HORAS[dia];
+      if (!h || (i === 0 && ar.getUTCHours() * 60 + ar.getUTCMinutes() >= h[0] * 60 + h[1])) continue;
+      estadoKick.textContent = 'Próximo stream: ' + (i === 0 ? 'hoy' : i === 1 ? 'mañana' : DIAS[dia]) + ' ' + h[0] + ':' + ('0' + h[1]).slice(-2) + ' (ARG)';
+      break;
+    }
+    if (window.fetch) {
+      fetch('https://kick.com/api/v2/channels/limoncetee/livestream', { credentials: 'omit' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (d) {
+          if (!d || !d.data) return;
+          barra.classList.add('en-vivo');
+          estadoKick.textContent = 'En vivo ahora en Kick';
+        }).catch(function () {});
+    }
+  }
   // Botón para copiar el código de la mira
   document.querySelectorAll('button[data-copiar]').forEach(function (b) {
     b.addEventListener('click', function () {

@@ -10,7 +10,7 @@
   if (!input || !cont) return;
 
   var MAPAS = ['mirage', 'dust2', 'nuke', 'anubis', 'inferno', 'ancient', 'vertigo', 'overpass', 'cache', 'train'];
-  var VACIAS = ' de del en la el las los lo a al y o para como con que un una unos unas por mi tu se es mas sin video videos cs2 cs counter strike ';
+  var VACIAS = ' de del en la el las los lo a al y o para como con que un una unos unas por mi tu se es mas sin video videos cs2 cs counter strike tirar tiro tira hacer hago hacen quiero necesito ver desde cual cuales mejor mejores ';
   var datos = null, grupos = {}, frases = [];
 
   function normal(t) {
@@ -23,8 +23,13 @@
   function esc(t) {
     return String(t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; });
   }
-  // Distancia de edición ≤ 1 (un error de tipeo)
+  // Distancia de edición ≤ 1 (un error de tipeo) o dos letras seguidas cambiadas de lugar («dsut2»)
   function casi(a, b) {
+    if (a.length === b.length) {
+      var k = 0;
+      while (k < a.length && a[k] === b[k]) k++;
+      if (k < a.length - 1 && a[k] === b[k + 1] && a[k + 1] === b[k] && a.slice(k + 2) === b.slice(k + 2)) return true;
+    }
     if (Math.abs(a.length - b.length) > 1) return false;
     var i = 0, j = 0, dif = 0;
     while (i < a.length && j < b.length) {
@@ -66,7 +71,7 @@
       for (var k = 0; k < variantes.length; k++) {
         var q = variantes[k];
         if (w === q) return peso;
-        if (q.length >= 3 && w.indexOf(q) === 0) mejor = Math.max(mejor, peso * 0.8);
+        if (q.length >= 3 && w.indexOf(q) === 0 && !(q === 'mira' && w === 'mirage')) mejor = Math.max(mejor, peso * 0.8);
         else if (tipeo && q.length >= 5 && casi(q, w)) mejor = Math.max(mejor, peso * 0.5);
       }
     }
@@ -78,6 +83,11 @@
     var letras = q.filter(function (w) { return w.length === 1; });           // "a", "b": sites
     var claves = q.filter(function (w) { return w.length > 1 && VACIAS.indexOf(' ' + w + ' ') === -1; });
     if (!claves.length) return { lista: [], exacto: true };
+    // Un mapa mal escrito («dsut2», «mirgae») cuenta como el mapa
+    claves = claves.map(function (w) {
+      if (w.length < 4 || grupos[w] || MAPAS.indexOf(w) > -1) return w;
+      return MAPAS.filter(function (m) { return casi(w, m); })[0] || w;
+    });
     var vars = claves.map(function (w) { return grupos[w] ? grupos[w] : [w]; });
     var todos = [], parciales = [];
     datos.videos.forEach(function (v) {
@@ -108,7 +118,7 @@
     if (v.b && !v.min) chips += '<span class="chip naranja">' + esc(v.b) + '</span>';
     var afuera = !!v.x;
     var attrs = afuera ? ' target="_blank" rel="noopener"' : '';
-    var accion = afuera ? 'Ver en ' + (RED[v.x] || 'la red') + ' ↗' : (v.min ? 'Ver el video →' : 'Ver la jugada →');
+    var accion = afuera ? 'Ver en ' + (RED[v.x] || 'la red') + ' ↗' : 'Ver el video →';
     var dentro = v.en ? '<p>Dentro del video: <strong>' + esc(v.en) + '</strong>' +
       (v.min && v.x !== 'youtube' ? '. Adelantalo hasta el ' + esc(v.min) + '.' : '') + '</p>' : '';
     return '<article class="tarjeta reel"><div class="datos">' + chips + '</div>' +

@@ -125,11 +125,11 @@ a.chip:hover{color:var(--tinta);box-shadow:2px 2px 0 #fff}
 .destacado{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:26px;align-items:center}
 @media (max-width:760px){.destacado{grid-template-columns:1fr}}
 .embed{position:relative;width:100%;max-width:340px;aspect-ratio:9/16;background:#000 center/cover;border:3px solid var(--tinta);border-radius:18px;box-shadow:0 0 0 3px #fff,8px 10px 0 3px rgba(0,0,0,.55);overflow:hidden;margin:0 auto;transform:rotate(-1.5deg)}
-.embed button{all:unset;cursor:pointer;position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:20px;
+.embed :is(button,.embed-afuera){all:unset;cursor:pointer;position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:20px;
   background:radial-gradient(circle at 50% 35%,rgba(255,190,30,.28),transparent 60%),#15110c;color:#fff;font:700 1.2rem var(--cuerpo);text-transform:uppercase;letter-spacing:.05em}
-.embed button .play{width:78px;height:78px;border-radius:50%;background:var(--lima);display:grid;place-items:center;border:3px solid var(--tinta);box-shadow:4px 4px 0 #fff}
-.embed button .play svg{width:34px;height:34px;margin-left:5px}
-.embed button:focus-visible{outline:3px solid var(--naranja);outline-offset:-3px}
+.embed :is(button,.embed-afuera) .play{width:78px;height:78px;border-radius:50%;background:var(--lima);display:grid;place-items:center;border:3px solid var(--tinta);box-shadow:4px 4px 0 #fff}
+.embed :is(button,.embed-afuera) .play svg{width:34px;height:34px;margin-left:5px}
+.embed :is(button,.embed-afuera):focus-visible{outline:3px solid var(--naranja);outline-offset:-3px}
 .embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}
 .embed.horizontal{aspect-ratio:16/9;max-width:100%}
 
@@ -209,7 +209,7 @@ a.chip:hover{color:var(--tinta);box-shadow:2px 2px 0 #fff}
 .tema li a{font-weight:700}
 
 /* Migas */
-.migas{padding:16px 0 0;font-size:1rem;color:var(--texto-2)}
+.migas{padding-top:16px;font-size:1rem;color:var(--texto-2)}
 .migas ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .migas li+li::before{content:"›";margin-right:6px;color:var(--naranja)}
 .migas a{color:var(--texto-2)}
@@ -277,7 +277,8 @@ a.seguir-video:hover{transform:rotate(-1deg) translateY(-3px);box-shadow:0 0 0 3
 .barra-kick{display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 14px;background:#121a08;border-bottom:2px solid var(--tinta);box-shadow:0 2px 0 var(--lima-osc);color:var(--texto);text-decoration:none;font-weight:500;font-size:1.02rem;text-align:center}
 .barra-kick strong{color:var(--lima)}
 .barra-kick:hover{background:#15240b;color:#fff}
-.barra-kick .punto{width:10px;height:10px;border-radius:50%;background:#ff2b2b;box-shadow:0 0 0 3px rgba(255,43,43,.25);flex:none;animation:latido 1.6s infinite}
+.barra-kick .punto{width:10px;height:10px;border-radius:50%;background:#6b6b60;flex:none}
+.barra-kick.en-vivo .punto{background:#ff2b2b;box-shadow:0 0 0 3px rgba(255,43,43,.25);animation:latido 1.6s infinite}
 @keyframes latido{50%{box-shadow:0 0 0 6px rgba(255,43,43,0)}}
 .discord.kick{background:radial-gradient(circle at 85% 30%,rgba(255,170,30,.2),transparent 55%),var(--fondo-2);transform:rotate(.6deg)}
 @media (max-width:520px){.barra-kick .largo{display:none}.barra-kick{font-size:.98rem}}

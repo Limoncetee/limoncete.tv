@@ -516,3 +516,16 @@ a.seguir-video:hover{transform:rotate(-1deg) translateY(-3px);box-shadow:0 0 0 3
 .mas-videos summary::-webkit-details-marker{display:none}
 .mas-videos summary:hover{border-color:var(--lima);color:var(--lima)}
 .mas-videos[open] summary{display:none}
+
+/* Página para marcas */
+.cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:14px}
+a.cifra{display:grid;justify-items:center;text-align:center;gap:4px}
+.cifra svg{width:34px;height:34px;color:var(--lima)}
+.cifra strong{font:400 clamp(2.6rem,6vw,3.6rem)/1.1 var(--titulos)}
+.cifra span{color:var(--texto-2);font-size:1.08rem}
+@media (max-width:620px){.cifras{grid-template-columns:1fr;gap:16px}}
+.pasos-marca{list-style:none;counter-reset:p;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.pasos-marca li{counter-increment:p;display:flex;align-items:center;gap:14px;font-size:1.2rem}
+.pasos-marca li::before{content:counter(p);flex:none;width:46px;height:46px;display:grid;place-items:center;border-radius:50%;background:var(--citrico);color:var(--tinta);border:3px solid var(--tinta);box-shadow:0 0 0 2px #fff;font:400 1.4rem var(--titulos)}
+#contacto{scroll-margin-top:80px}
+.tarjeta .ver-negocio{color:var(--lima);font-weight:700;margin:10px 0 0}

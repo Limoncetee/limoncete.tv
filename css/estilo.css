@@ -445,10 +445,9 @@ a.seguir-video:hover{transform:rotate(-1deg) translateY(-3px);box-shadow:0 0 0 3
 /* Patrocinadores (06/12) */
 .patros{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;margin-top:14px}
 .patro{border:3px solid var(--tinta);border-radius:16px;box-shadow:0 0 0 3px var(--borde);background:var(--tarjeta);padding:18px;display:flex;flex-direction:column;gap:10px}
-.patro-upgrader{box-shadow:0 0 0 3px #ffd600}
+.patro:only-child{max-width:560px}
 .patro-evereyn{box-shadow:0 0 0 3px #9b4dff}
 .patro-img{display:block;border-radius:12px;overflow:hidden;background:#fff}
-.patro-upgrader .patro-img{background:transparent}
 .patro-img img{display:block;width:100%;height:auto}
 .patro h3{margin:4px 0 0;font-size:1.4rem}
 .patro p{margin:0}

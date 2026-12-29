@@ -123,7 +123,7 @@
     var dentro = v.en ? '<p>Dentro del video: <strong>' + esc(v.en) + '</strong>' +
       (v.min && v.x !== 'youtube' ? '. Adelantalo hasta el ' + esc(v.min) + '.' : '') + '</p>' : '';
     var foto = v.i ? '<span class="mini"><img src="' + esc(v.i) + '" alt="" width="270" height="480" loading="lazy"></span>' :
-      '<span class="mini sin-foto"><img src="/img/' + (v.m && !/cache/i.test(v.m) ? 'mapa-' + normal(v.m).replace(/ /g, '') : 'poses/firma-cabeza') + '.webp" alt="" width="64" height="64"></span>';
+      '<span class="mini sin-foto"><img src="/img/' + (v.m ? 'mapa-' + normal(v.m).replace(/ /g, '') : 'poses/firma-cabeza') + '.webp" alt="" width="64" height="64"></span>';
     return '<article class="tarjeta reel">' + foto + '<div class="datos">' + chips + '</div>' +
       '<h3><a href="' + esc(v.u) + '"' + attrs + '>' + esc(v.t) + '</a></h3>' + dentro +
       '<div class="ver"><a href="' + esc(v.u) + '"' + attrs + '>' + accion + '</a></div></article>';

@@ -307,6 +307,10 @@ a.seguir-video:hover{transform:rotate(-1deg) translateY(-3px);box-shadow:0 0 0 3
 .explicacion[open] summary::after{content:"–"}
 .explicacion h3{margin:6px 18px 4px;font-size:1.25rem}
 .explicacion p{margin:0 18px 14px}
+.explicacion .pasos-texto{margin:0 18px 14px;padding-left:1.4em}
+.pasos-texto li{margin:0 0 10px}
+.pasos-texto li::marker{color:var(--lima);font-weight:700}
+.pasos-texto strong{color:var(--lima)}
 
 .copa .meta .icono-10{width:110px;height:110px;margin:0 auto 4px;border-radius:50%;box-shadow:0 0 0 4px #fff,0 6px 0 4px rgba(0,0,0,.55)}
 @media (max-width:760px){.copa .meta .icono-10{width:78px;height:78px}}

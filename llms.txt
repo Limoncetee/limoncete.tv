@@ -22,6 +22,7 @@ Limoncete es un creador de contenido argentino de Counter-Strike 2 y jugador FAC
 - [Inicio](https://limoncete.tv/): quién es Limoncete y sus redes.
 - [Sobre mí](https://limoncete.tv/sobre-mi/): historia, contenido, streams y contacto.
 - [Guía para llegar a nivel 10 de FACEIT](https://limoncete.tv/guia-nivel-10/): ruta en tres etapas, objetivo 2001+ de Elo.
+- [¿Recién empezás?](https://limoncete.tv/principiantes/): qué es FACEIT, jerga de CS2 y plan de la primera semana.
 - [Lineups por mapa](https://limoncete.tv/mapas/): smokes, flashes, molotovs, detos y tips.
 - [Todos los videos](https://limoncete.tv/videos/)
 - [Preguntas frecuentes](https://limoncete.tv/preguntas-frecuentes/)
